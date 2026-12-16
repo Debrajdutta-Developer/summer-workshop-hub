@@ -2,7 +2,7 @@
 
 A modern, high-performance web application designed to manage enrolments for an **AI & Robotics Summer Workshop for Kids (9–14)**. 
 
-Built with the latest web technologies, it features a highly polished landing page and a secure admin dashboard for managing enquiries.
+Built with a modern TypeScript stack, it includes a workshop landing page, a validated enquiry form, and an admin enquiry dashboard backed by Supabase.
 
 ## 🚀 What It Is (Project Overview)
 
